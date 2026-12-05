@@ -84,7 +84,7 @@ Integrates STEEP classification, Schwartz scenario planning, Three Horizons, Hin
 ### [AI Education Toolkits](https://github.com/Lesterhau/ai-education-toolkits) — Free Implementation Guides for School Leaders
 > *Because the gap in state AI guidance is real and the deadlines aren't waiting.*
 
-Two free frameworks — one for K-12 superintendents and principals, one for university presidents and provosts. No paywall. No consultant required. Of the 34 state AI education documents currently in circulation, zero include a named implementation role with a job description. These do.
+Two free frameworks — one for K-12 superintendents and principals, one for university presidents and provosts. No paywall. No consultant required. Of the 34 state AI education documents currently in circulation, zero include a named implementation role with a job description. These do. Grounded in UNESCO, AI4K12, and TeachAI guidance, plus MIT's 2026 Ad Hoc Committee report on AI in teaching and learning.
 
 `AI Policy` `K-12` `Higher Education` `Implementation Framework` `Open Access`
 
