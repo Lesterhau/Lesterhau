@@ -5,7 +5,7 @@
 **Economist · Futurist · Applied Researcher · Essayist**
 
 *B.S. Economics · University of Houston, 2026*
-*M.S. Foresight · University of Houston, Fall 2026*
+*M.S. Foresight · University of Houston (in progress)*
 *22-year U.S. Navy Veteran · Houston, TX*
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--7840--5676-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-7840-5676)
@@ -21,7 +21,7 @@ I work at the intersection of behavioral economics, urban systems, and applied f
 
 Three papers on SSRN. One under journal review. Building a hyperlocal social app, a foresight intelligence platform, and **Humanity Loop** — an open experiment in turning LLMs into a distributed public-interest workforce. Now pursuing an M.S. in Foresight at the University of Houston.
 
-> *"The research question I keep returning to: what happens to human decision-making when systems fail slowly enough that we adapt to them?"*
+> *"The research question I keep asking: what happens to human decision-making when systems fail slowly enough that we adapt to them?"*
 
 ---
 
@@ -32,7 +32,7 @@ All papers available on SSRN. Data publicly archived on Harvard Dataverse.
 <!-- PAPERS:START -->
 | Paper | Venue | Status | Data |
 |---|---|---|---|
-| **[Rational Foreclosure: A Stochastic Reference Point Model of Aspirational Abandonment under Positional Drift](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6614858)** | *Theoretical Economics* (target) | ✅ SSRN Posted | [![DOI](https://img.shields.io/badge/DOI-10.7910%2FDVN%2FV5NSZX-blue?style=flat-square)](https://doi.org/10.7910/DVN/V5NSZX) |
+| **[Rational Foreclosure: Hope as an Economic Indicator](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6614858)** | *Theoretical Economics* (target) | ✅ SSRN Posted | [![DOI](https://img.shields.io/badge/DOI-10.7910%2FDVN%2FV5NSZX-blue?style=flat-square)](https://doi.org/10.7910/DVN/V5NSZX) |
 | **[The Regime Boundaries of AI-Amplified Research: Task Complementarity, Physical Validation, and the Limits of Semi-Endogenous Growth](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6649740)** | *Journal of Economic Growth* · BUPA submission pending | ✅ SSRN Posted | [![DOI](https://img.shields.io/badge/DOI-10.7910%2FDVN%2FFA75PH-blue?style=flat-square)](https://doi.org/10.7910/DVN/FA75PH) |
 | **[Two Sectors, One Airspace: Workload, Complexity, and Safety in Air Traffic Control](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6520839)** | *Journal of Air Transport Management* | 🔄 Under Review | [![DOI](https://img.shields.io/badge/DOI-10.7910%2FDVN%2FUNRVAO-blue?style=flat-square)](https://doi.org/10.7910/DVN/UNRVAO) |
 <!-- PAPERS:END -->
@@ -72,15 +72,6 @@ The project now runs live recurring workers for emergency-alert auditing, federa
 
 ---
 
-### [SwarmMind](https://github.com/Lesterhau/swarmind) — AI-Native Foresight Intelligence
-> *Structured scenario planning that doesn't require a PhD to run.*
-
-Integrates STEEP classification, Schwartz scenario planning, Three Horizons, Hines HAT axes, CLA, Spiral Dynamics, and Polak Future Image scoring into a single workflow. Built for foresight practitioners, policy analysts, and organizations that plan in years not quarters.
-
-`Foresight` `Scenario Planning` `STEEP` `Strategic Intelligence`
-
----
-
 ### [AI Education Toolkits](https://github.com/Lesterhau/ai-education-toolkits) — Free Implementation Guides for School Leaders
 > *Because the gap in state AI guidance is real and the deadlines aren't waiting.*
 
@@ -89,6 +80,15 @@ Two free frameworks — one for K-12 superintendents and principals, one for uni
 `AI Policy` `K-12` `Higher Education` `Implementation Framework` `Open Access`
 
 [View K-12 Toolkit](https://lesterhau.github.io/ai-education-toolkits/Before%20You%20Launch%20-%20AI%20in%20Schools%20HTML.html) · [View Higher Ed Toolkit](https://lesterhau.github.io/ai-education-toolkits/Before%20You%20Launch%20-%20AI%20in%20Higher%20Education%20HTML.html)
+
+---
+
+### [SwarmMind](https://github.com/Lesterhau/swarmind) — AI-Native Foresight Intelligence
+> *Structured scenario planning that doesn't require a PhD to run.*
+
+Integrates STEEP classification, Schwartz scenario planning, Three Horizons, Hines HAT axes, CLA, Spiral Dynamics, and Polak Future Image scoring into a single workflow. Built for foresight practitioners, policy analysts, and organizations that plan in years not quarters.
+
+`Foresight` `Scenario Planning` `STEEP` `Strategic Intelligence`
 
 ---
 
