@@ -32,7 +32,7 @@ All papers available on SSRN. Data publicly archived on Harvard Dataverse.
 <!-- PAPERS:START -->
 | Paper | Venue | Status | Data |
 |---|---|---|---|
-| **[Rational Foreclosure: Hope as an Economic Indicator](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6614858)** | *Theoretical Economics* (target) | ✅ SSRN Posted | [![DOI](https://img.shields.io/badge/DOI-10.7910%2FDVN%2FV5NSZX-blue?style=flat-square)](https://doi.org/10.7910/DVN/V5NSZX) |
+| **[Rational Foreclosure: Hope as an Economic Variable](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6614858)** | *Journal submission in progress* | ✅ SSRN Posted | [![DOI](https://img.shields.io/badge/DOI-10.7910%2FDVN%2FV5NSZX-blue?style=flat-square)](https://doi.org/10.7910/DVN/V5NSZX) |
 | **[The Regime Boundaries of AI-Amplified Research: Task Complementarity, Physical Validation, and the Limits of Semi-Endogenous Growth](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6649740)** | *Journal of Economic Growth* · BUPA submission pending | ✅ SSRN Posted | [![DOI](https://img.shields.io/badge/DOI-10.7910%2FDVN%2FFA75PH-blue?style=flat-square)](https://doi.org/10.7910/DVN/FA75PH) |
 | **[Two Sectors, One Airspace: Workload, Complexity, and Safety in Air Traffic Control](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6520839)** | *Journal of Air Transport Management* | 🔄 Under Review | [![DOI](https://img.shields.io/badge/DOI-10.7910%2FDVN%2FUNRVAO-blue?style=flat-square)](https://doi.org/10.7910/DVN/UNRVAO) |
 <!-- PAPERS:END -->
@@ -79,7 +79,18 @@ Two free frameworks — one for K-12 superintendents and principals, one for uni
 
 `AI Policy` `K-12` `Higher Education` `Implementation Framework` `Open Access`
 
-[View K-12 Toolkit](https://lesterhau.github.io/ai-education-toolkits/Before%20You%20Launch%20-%20AI%20in%20Schools%20HTML.html) · [View Higher Ed Toolkit](https://lesterhau.github.io/ai-education-toolkits/Before%20You%20Launch%20-%20AI%20in%20Higher%20Education%20HTML.html)
+[K-12 Executive Overview](https://lesterhau.github.io/ai-education-toolkits/HS%20Toolkit%20Executive%20Overview.pdf) · [View Higher Ed Toolkit](https://lesterhau.github.io/ai-education-toolkits/Before%20You%20Launch%20-%20AI%20in%20Higher%20Education%20HTML.html)
+
+---
+
+### [Hope Gap Index](https://lesterhau.github.io/rational-foreclosure/) — A Planning Tool for Where Hope Is Running Out
+> *An economic index for hope, the way GDP and CPI are indexes for output and prices.*
+
+Built from my paper *Rational Foreclosure: Hope as an Economic Variable*. Pick a U.S. state, county, or large city, a goal (owning a home or keeping up with the cost of living), and a group. The Hope Gap Index shows how far people are from the point where giving up becomes rational, how many are already past it, and what it would take in homes built or pay growth to close the gap. Built for federal, state, county, and city officials. Data refreshes twice a week from public sources (FRED, BLS, FHFA, Zillow, Census).
+
+`Economic Indicators` `Policy Tools` `Behavioral Economics` `Open Data` `Reproducible Research`
+
+[Open the Hope Gap Index](https://lesterhau.github.io/rational-foreclosure/) · [Paper, code & methods](https://github.com/Lesterhau/rational-foreclosure) · [Read on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6614858)
 
 ---
 
@@ -124,10 +135,11 @@ Parcel boundary overlays, offline mode, ArcGIS satellite tiles, crowdsourced fie
 Essays at **[RLPerspectives.com](https://rlperspectives.com)** — Confessional before analytical. Structurally chaotic in the way that things that are actually true tend to be.
 
 <!-- SUBSTACK:START -->
+- [Bad Math Has Been Setting ATC Labor Policy Since 1981](https://rlperspectives.substack.com/p/bad-math-has-been-setting-atc-labor)
 - [The Math Says The Kids Are Right](https://rlperspectives.substack.com/p/the-math-says-the-kids-are-right)
 - [Leftists! Governments and AI Companies Are Designing Your Future Without You](https://rlperspectives.substack.com/p/leftists-governments-and-ai-companies)
-- [The Boring Couple, and the Church That Never Met Jesus](https://rlperspectives.substack.com/p/the-boring-couple)
-- [Propaganda Machines](https://rlperspectives.substack.com/p/propaganda-machines)
+- [The Boring Couple and the Church That Never Met Jesus](https://rlperspectives.substack.com/p/the-boring-couple-and-the-church)
+- [When Your Best Friends Becomes Propaganda Machines](https://rlperspectives.substack.com/p/when-your-best-friends-becomes-propaganda)
 <!-- SUBSTACK:END -->
 
 ---
