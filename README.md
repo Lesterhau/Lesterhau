@@ -94,12 +94,14 @@ Built from my paper *Rational Foreclosure: Hope as an Economic Variable*. Pick a
 
 ---
 
-### [SwarmMind](https://github.com/Lesterhau/swarmind) — AI-Native Foresight Intelligence
-> *Structured scenario planning that doesn't require a PhD to run.*
+### [Ansoff](https://github.com/Lesterhau/ansoff) — Horizon Scanning That Finds the Silences
+> *Named for Igor Ansoff, who argued in 1975 that the surprises that matter show up first as weak signals.*
 
-Integrates STEEP classification, Schwartz scenario planning, Three Horizons, Hines HAT axes, CLA, Spiral Dynamics, and Polak Future Image scoring into a single workflow. Built for foresight practitioners, policy analysts, and organizations that plan in years not quarters.
+A free desktop app for Step 2 (Scanning) of the Houston Foresight Framework. Start a Domain map, scan news, research, government, tech and other sources, and an AI pulls out the signals of change. Sort them into TIPPOs (trends, issues, plans, projections, obstacles), tag them by STEEP, and view them on a radar, the Change triangle or the Three Horizons. The **Negative space** scan maps the drivers a serious conversation about your topic should cover, flags the ones nobody is talking about, and runs probes to tell a real silence from a gap in your sources. Your library stays on your own computer, everyone connects their own AI account, and a class can pool its finds in a shared team library.
 
-`Foresight` `Scenario Planning` `STEEP` `Strategic Intelligence`
+`Foresight` `Horizon Scanning` `Weak Signals` `Electron` `Open Source`
+
+[Download for Windows](https://github.com/Lesterhau/ansoff/releases/latest/download/Ansoff-Setup.exe) · [Download for Mac](https://github.com/Lesterhau/ansoff/releases/latest) · [See the code](https://github.com/Lesterhau/ansoff)
 
 ---
 
